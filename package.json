@@ -1,0 +1,30 @@
+{
+  "name": "fab-native-tabs",
+  "version": "1.0.0",
+  "description": "Native iOS 26 Liquid Glass tab bar with FAB for Expo — iOS only",
+  "main": "index.ts",
+  "keywords": [
+    "expo",
+    "ios",
+    "tab-bar",
+    "liquid-glass",
+    "fab",
+    "ios26",
+    "react-native"
+  ],
+  "license": "MIT",
+  "author": "ZakDev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZakDev1/fab-native-tabs"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

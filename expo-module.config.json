@@ -1,0 +1,8 @@
+{
+  "platforms": ["apple"],
+  "apple": {
+    "modules": ["FabNativeTabsModule"],
+    "swiftModuleName": "fab_native_tabs",
+    "podspecPath": "fab-native-tabs.podspec"
+  }
+}
